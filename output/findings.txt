@@ -1,0 +1,19 @@
+Raw has 1,058,319 entries (62.3% of the two categories) and is selected for further analysis.
+Raw: 1,058,319; Equipped: 640,876. Valid Raw results: 1,016,366; Sheffield baseline matches: 0.
+Female: median total 307.5 kg; middle 50% 260.0–357.5 kg (n=340,624). Bodyweight mix may differ.
+Female: bodyweight–total Spearman correlation 0.42; association, not causation.
+Male: median total 542.5 kg; middle 50% 465.0–622.5 kg (n=675,742). Bodyweight mix may differ.
+Male: bodyweight–total Spearman correlation 0.57; association, not causation.
+Female: 2,317 entries (18.5%) in 2012 versus 48,083 (34.4%) in 2025.
+Male: 10,205 entries (81.5%) in 2012 versus 91,873 (65.6%) in 2025.
+Among countries with at least 100 recorded Raw entries in 2024, Malta has the highest recorded rate (1292.1 per million).
+Female: Bench press contributes on average 20.2% of total (n=340,499).
+Female: Deadlift contributes on average 43.8% of total (n=340,499).
+Female: Squat contributes on average 35.9% of total (n=340,499).
+Male: Bench press contributes on average 23.5% of total (n=675,271).
+Male: Deadlift contributes on average 41.1% of total (n=675,271).
+Male: Squat contributes on average 35.3% of total (n=675,271).
+IPF Female, Raw: median total 380.0 kg (n=1,351).
+IPF Female, Equipped: median total 460.0 kg (n=633).
+IPF Male, Raw: median total 637.5 kg (n=1,109).
+IPF Male, Equipped: median total 697.5 kg (n=666).
