@@ -59,6 +59,7 @@ The project was developed using Python 3.14, Visual Studio Code, Jupyter Noteboo
 | [Pillow](https://pillow.readthedocs.io/) | Image handling |
 | [IPyKernel](https://ipykernel.readthedocs.io/) | Jupyter kernel support |
 | [NBFormat](https://nbformat.readthedocs.io/) | Notebook format support |
+| `.gitattributes` | Excludes generated HTML reports from GitHub language statistics |
 
 ## Installation and usage
 
