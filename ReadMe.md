@@ -106,9 +106,23 @@ The author is responsible for reviewing and understanding the implementation, an
 
 ## Contributions
 
-Feedback, corrections and suggestions are welcome through [GitHub Issues](https://github.com/Emmagra/Powerlifting-Analysis/issues).
+Feedback, corrections and suggestions are welcome through
+[GitHub Issues](https://github.com/Emmagra/Powerlifting-Analysis/issues).
 
-To contribute, fork the repository, create a branch, test your changes and submit a pull request.
+To contribute, fork the repository, create a branch, test your
+changes and submit a pull request.
+
+## Disclaimer
+
+This project was developed for educational and research purposes
+as part of the HEL-8048 Programming course at UiT.
+
+The findings are descriptive and should be interpreted in the
+context of the data coverage and methodological limitations
+discussed in the academic PDF report.
+
+The project is independent of OpenPowerlifting, the World Bank
+and the International Powerlifting Federation.
 
 ## Citation
 
