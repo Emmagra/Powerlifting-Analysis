@@ -25,7 +25,7 @@ The project demonstrates Python programming, data processing, API integration, f
 | [World Bank API](https://data.worldbank.org/indicator/SP.POP.TOTL) | Population data retrieved programmatically for geographical comparisons |
 | [International Powerlifting Federation](https://www.powerlifting.sport/) | Competition rules, weight classes and historical context |
 
-The incomplete 2026 competition year is excluded. The original dataset must be downloaded separately due to its size.
+The incomplete 2026 competition year is excluded. The original powerlifting dataset must be downloaded separately due to its size.
 
 ## Repository structure
 
