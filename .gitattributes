@@ -1,0 +1,2 @@
+# Exclude generated HTML report from language statistics
+Powerlifting_Interactive_Explorer.html linguist-generated=true
