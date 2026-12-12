@@ -1,1 +1,0 @@
-Horizontal bars support country comparisons; activity is not prevalence.

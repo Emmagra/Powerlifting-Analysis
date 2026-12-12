@@ -1,1 +1,0 @@
-Fixed bodyweight bands reduce changes in bodyweight composition. Lines show medians; shading shows middle 50%. At least 30 entries per year. These are repeated cross-sectional records, not individual athlete progress.
