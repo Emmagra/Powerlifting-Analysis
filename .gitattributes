@@ -1,2 +1,5 @@
-# Exclude generated HTML report from language statistics
-Powerlifting_Interactive_Explorer.html linguist-generated=true
+# Exclude generated HTML reports from language statistics
+*.html linguist-generated=true linguist-detectable=false
+
+# Include Jupyter notebooks in language statistics
+*.ipynb linguist-detectable=true
