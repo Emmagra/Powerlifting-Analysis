@@ -1,0 +1,14 @@
+# Generated analysis results
+.powerlifting_results/
+
+# Local development environment
+.vscode/
+.venv/
+
+# Python and Jupyter cache
+__pycache__/
+.ipynb_checkpoints/
+
+# Downloaded datasets
+*.csv
+*.zip

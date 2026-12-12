@@ -112,9 +112,6 @@ Granly, E. N. (2026). *Powerlifting: Global Participation and Strength Developme
 
 ## License
 
+This project is licensed under the [MIT License](LICENCE).
 
-This project is licensed under the [MIT License](LICENSE),
-allowing reuse, modification and distribution.
-
-External datasets and libraries retain their respective
-licensing conditions.
+External datasets and libraries retain their respective licensing conditions.
