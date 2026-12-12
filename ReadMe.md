@@ -126,9 +126,13 @@ and the International Powerlifting Federation.
 
 ## Citation
 
+## Citation
+
 If you use or adapt this project, please cite:
 
-Granly, E. N. (2026). *Powerlifting: Global Participation and Strength Development* [Computer software]. GitHub. https://github.com/Emmagra/Powerlifting-Analysis
+```text
+Granly, E. N. (2026). Powerlifting: Global Participation and Strength Development [Computer software]. GitHub. https://github.com/Emmagra/Powerlifting-Analysis
+```
 
 ## Licence
 
