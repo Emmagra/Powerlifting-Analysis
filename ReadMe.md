@@ -1,12 +1,5 @@
 # Powerlifting: Global Participation and Strength Development
 
-**Author:** Emma Nilsen Granly  
-**Institution:** UiT The Arctic University of Norway  
-**Course:** HEL-8048 – Programming  
-**Semester:** Autumn 2026  
-**Programming language:** Python  
-**Licence:** MIT  
-
 ## Project overview
 
 Inspired by my personal interest in powerlifting, this project explores geographical participation, historical development and strength performance using publicly available competition data.
