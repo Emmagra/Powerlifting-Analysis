@@ -35,7 +35,7 @@ The incomplete 2026 competition year is excluded. The original powerlifting data
 | [Pdf_HTML_Report.ipynb](Pdf_HTML_Report.ipynb) | Automated HTML and PDF report generation |
 | [Powerlifting_Interactive_Explorer.html](https://emmagra.github.io/Powerlifting-Analysis/Powerlifting_Interactive_Explorer.html) | Interactive visualisations and analytical findings |
 | [Powerlifting_Project_Report.pdf](Powerlifting_Project_Report.pdf) | Methodological justification, visualisation choices and limitations |
-| [ReadMe.md](ReadMe.md) | Project documentation |
+| [README.md](README.md) | Project documentation |
 | [LICENCE](LICENCE) | MIT Licence |
 | [.gitignore](.gitignore) | Excludes intermediate results, datasets and local development settings |
 | [.gitattributes](.gitattributes) | Configures GitHub language detection to exclude generated HTML reports |
