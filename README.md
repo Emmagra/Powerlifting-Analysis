@@ -4,6 +4,8 @@
 
 Inspired by my personal interest in powerlifting, this project explores geographical participation, historical development and strength performance using publicly available competition data.
 
+Powerlifting is a strength sport consisting of three lifts: the squat, bench press and deadlift. An athlete's competition total is calculated by summing their best successful attempt in each lift. Competitions are organised by sex, weight class and equipment category. Raw powerlifting permits limited supportive equipment, whereas Equipped powerlifting allows specialised supportive suits and shirts.
+
 The project demonstrates Python programming, data processing, API integration, functional abstraction, statistical analysis, customised visualisations and automated reporting.
 
 ### Research questions
