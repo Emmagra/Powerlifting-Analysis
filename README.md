@@ -77,7 +77,7 @@ uv venv --python 3.14
 Install the Python packages:
 
 ```powershell
-uv pip install pandas numpy requests scipy matplotlib plotly reportlab pillow ipykernel nbformat
+uv pip install --link-mode=copy pandas numpy requests scipy matplotlib plotly reportlab pillow ipykernel nbformat
 ```
 
 ### Running the project
